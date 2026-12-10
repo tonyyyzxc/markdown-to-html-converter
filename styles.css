@@ -1,0 +1,162 @@
+:root {
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #1d2924;
+  background: #f3f6f4;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: clamp(1.25rem, 4vw, 3.5rem);
+}
+
+.page-header {
+  margin: 0 0 2rem;
+}
+
+.eyebrow {
+  margin: 0 0 0.6rem;
+  color: #39765a;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  letter-spacing: -0.045em;
+}
+
+.intro {
+  margin: 0.65rem 0 0;
+  color: #64716b;
+  font-size: 1rem;
+}
+
+#container {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 1rem;
+}
+
+.container {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  padding: 1.15rem;
+  border: 1px solid #dce5df;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgb(30 55 42 / 5%);
+}
+
+.container h2 {
+  margin: 0 0 0.85rem;
+  font-size: 0.95rem;
+  font-weight: 650;
+}
+
+textarea,
+#html-output,
+#preview {
+  width: 100%;
+  min-height: 420px;
+  border: 1px solid #e0e7e2;
+  border-radius: 8px;
+  background: #fbfcfb;
+}
+
+textarea {
+  flex: 1;
+  padding: 0.9rem;
+  color: inherit;
+  font: 0.9rem/1.6 Consolas, "Courier New", monospace;
+  resize: vertical;
+}
+
+textarea:focus {
+  border-color: #4a8969;
+  outline: 3px solid rgb(74 137 105 / 16%);
+}
+
+#html-output,
+#preview {
+  overflow: auto;
+  padding: 0.9rem;
+}
+
+#html-output {
+  color: #3e5b4b;
+  font: 0.84rem/1.6 Consolas, "Courier New", monospace;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+#preview {
+  line-height: 1.6;
+}
+
+#preview h1,
+#preview h2,
+#preview h3 {
+  margin: 0 0 0.75rem;
+  letter-spacing: normal;
+}
+
+#preview blockquote {
+  margin: 0;
+  padding-left: 0.85rem;
+  border-left: 3px solid #8bb59d;
+  color: #64716b;
+}
+
+#preview a {
+  color: #286744;
+}
+
+#preview img {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 1000px) {
+  #container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .container:last-child {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 640px) {
+  body {
+    padding: 1.25rem;
+  }
+
+  .page-header {
+    margin-bottom: 1.4rem;
+  }
+
+  #container {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .container:last-child {
+    grid-column: auto;
+  }
+
+  textarea,
+  #html-output,
+  #preview {
+    min-height: 280px;
+  }
+}

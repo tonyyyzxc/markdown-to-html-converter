@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Markdown to HTML Converter</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <header class="page-header">
+      <p class="eyebrow">MARKDOWN TOOL</p>
+      <h1>Markdown to HTML Converter</h1>
+      <p class="intro">
+        Write Markdown and see the HTML and preview update as you type.
+      </p>
+    </header>
+
+    <main id="container">
+      <section class="container" aria-labelledby="input-heading">
+        <h2 id="input-heading">Markdown input</h2>
+        <textarea
+          id="markdown-input"
+          placeholder="Enter your markdown here..."
+          aria-label="Markdown input"
+        ></textarea>
+      </section>
+      <section class="container" aria-labelledby="output-heading">
+        <h2 id="output-heading">Raw HTML output</h2>
+        <div id="html-output"></div>
+      </section>
+      <section class="container" aria-labelledby="preview-heading">
+        <h2 id="preview-heading">HTML preview</h2>
+        <div id="preview"></div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
